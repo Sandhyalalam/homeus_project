@@ -14,7 +14,7 @@ class MyApp extends StatelessWidget {
   Widget build(BuildContext context) {
     return MaterialApp(
       debugShowCheckedModeBanner: false,
-      useInheritedMediaQuery: true, // makes DevicePreview sizes propagate
+      useInheritedMediaQuery: true, 
       builder: DevicePreview.appBuilder,
       title: 'homeus',
       theme: AppTheme.light(),

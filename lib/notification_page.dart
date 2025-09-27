@@ -13,74 +13,7 @@ class NotificationPage extends StatelessWidget {
         title: const Text('Notifications'),
         backgroundColor: drawerColor,
       ),
-      drawer: Drawer(
-        child: Container(
-          color: const Color(0xFFF8F1E4), // light background
-          child: ListView(
-            padding: EdgeInsets.zero,
-            children: [
-              DrawerHeader(
-                decoration: const BoxDecoration(
-                  color: Color(0xFF29A1F7), // blue header
-                ),
-                child: Column(
-                  crossAxisAlignment: CrossAxisAlignment.start,
-                  children: const [
-                    CircleAvatar(
-                      radius: 30,
-                      backgroundImage: NetworkImage("https://picsum.photos/100"),
-                    ),
-                    SizedBox(height: 10),
-                    Text("Welcome, User!",
-                        style: TextStyle(color: Colors.white, fontSize: 18)),
-                  ],
-                ),
-              ),
-              ListTile(
-                leading: const Icon(Icons.settings, color: Colors.black87),
-                title: const Text('Settings', style: TextStyle(color: Colors.black87)),
-                onTap: () {
-                  Navigator.of(context).pop();
-                  Navigator.of(context).push(MaterialPageRoute(
-                    builder: (_) => const SettingsPage(),
-                  ));
-                },
-              ),
-              ListTile(
-                leading: const Icon(Icons.help_outline, color: Colors.black87),
-                title: const Text('Help & Support', style: TextStyle(color: Colors.black87)),
-                onTap: () {
-                  Navigator.of(context).pop();
-                  Navigator.of(context).push(MaterialPageRoute(
-                    builder: (_) => const HelpSupportPage(),
-                  ));
-                },
-              ),
-              ListTile(
-                leading: const Icon(Icons.logout, color: Colors.black87),
-                title: const Text('Logout', style: TextStyle(color: Colors.black87)),
-                onTap: () {
-                  // Add logout logic here
-                  Navigator.of(context).pop();
-                  showDialog(
-                    context: context,
-                    builder: (ctx) => AlertDialog(
-                      title: const Text('Logout'),
-                      content: const Text('You have been logged out.'),
-                      actions: [
-                        TextButton(
-                          onPressed: () => Navigator.of(ctx).pop(),
-                          child: const Text('OK'),
-                        ),
-                      ],
-                    ),
-                  );
-                },
-              ),
-            ],
-          ),
-        ),
-      ),
+      // Drawer removed as requested
       body: ListView(
         padding: const EdgeInsets.all(16),
         children: [
